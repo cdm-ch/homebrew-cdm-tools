@@ -1,15 +1,15 @@
 class Adc < Formula
   desc "CDM tool: adc"
   homepage "https://github.com/cdm-ch"
-  version "1.36.1"
+  version "1.37.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/adc/1.36.1/adc-1.36.1-darwin-intel.tar.gz"
-      sha256 "025373e3bec70b13a32c42b7b350d68d0bf29284eed6fbad43e39e0674443732"
+      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/adc/1.37.0/adc-1.37.0-darwin-intel.tar.gz"
+      sha256 "1537b93a5462cc9e9cf67f49bd1e199bf91a4ac0558fd35a18d42248c5d0c86e"
     else
-      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/adc/1.36.1/adc-1.36.1-darwin-arm.tar.gz"
-      sha256 "f0f45228bd4be1340f75d74e00567d5f1fcb9490379afb74332d5387fe340749"
+      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/adc/1.37.0/adc-1.37.0-darwin-arm.tar.gz"
+      sha256 "c2e928793d9a61446ae95e4ef208aa5df2c3323da5490e5e3194b80dd7018083"
     end
   end
 
