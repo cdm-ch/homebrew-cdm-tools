@@ -8,16 +8,16 @@
 # takes direct commits on master rather than pull requests. See README.
 class CdmShare < Formula
   desc "Publish a folder to the CDM artifact sharing service and print its URL"
-  homepage "https://git.cdm.smis.ch/bitbucket/projects/CCPT/repos/share"
-  version "1.0.14"
+  homepage "https://cdm.ghe.com/platform/share"
+  version "1.0.25"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/cdm-share/1.0.14/cdm-share-1.0.14-darwin-intel.tar.gz"
-      sha256 "86d39d194f391e703a9c729b9dcd4fea0b9f4d6c491f79cf3adc266f108c28f2"
+      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/cdm-share/1.0.25/cdm-share-1.0.25-darwin-intel.tar.gz"
+      sha256 "1f3bd3dd5153fe41cd3d9c92327aa16ea666f80f2550f11987fae6febeeeac96"
     else
-      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/cdm-share/1.0.14/cdm-share-1.0.14-darwin-arm.tar.gz"
-      sha256 "c4ab3b737bed458ac78696d7f8916e25c5f0380201918b4a1cc5e3b87fa667d9"
+      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/cdm-share/1.0.25/cdm-share-1.0.25-darwin-arm.tar.gz"
+      sha256 "695b253ff72f15e29f293ada0783836f3c8094a9fa4d9aedaf37fe85bfcd5643"
     end
   end
 
