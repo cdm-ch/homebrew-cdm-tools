@@ -9,15 +9,15 @@
 class CdmShare < Formula
   desc "Publish a folder to the CDM artifact sharing service and print its URL"
   homepage "https://cdm.ghe.com/platform/share"
-  version "1.0.25"
+  version "1.0.26"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/cdm-share/1.0.25/cdm-share-1.0.25-darwin-intel.tar.gz"
-      sha256 "1f3bd3dd5153fe41cd3d9c92327aa16ea666f80f2550f11987fae6febeeeac96"
+      url "https://nexus.dev.cdm-internal.ch/repository/homebrew-binaries/cdm-share/1.0.26/cdm-share-1.0.26-darwin-intel.tar.gz"
+      sha256 "b37cce7f97b48dd235ff19568b3bb471390db7b8e656f16061b9d44d49bde8c1"
     else
-      url "https://nexus.cdm.smis.ch/repository/homebrew-binaries/cdm-share/1.0.25/cdm-share-1.0.25-darwin-arm.tar.gz"
-      sha256 "695b253ff72f15e29f293ada0783836f3c8094a9fa4d9aedaf37fe85bfcd5643"
+      url "https://nexus.dev.cdm-internal.ch/repository/homebrew-binaries/cdm-share/1.0.26/cdm-share-1.0.26-darwin-arm.tar.gz"
+      sha256 "cd6bfd21182bf3d6a25c61ee809cbae1205326a8e8899fb701a8a2727d1147dc"
     end
   end
 
