@@ -18,6 +18,7 @@ brew install cdm/tools/version-compare   # Compare Kubernetes cluster versions
 brew install cdm/tools/better-clone      # Clone all repos from a Bitbucket project concurrently
 brew install cdm/tools/k8s-cli-downloader # Download and manage kubectl, flux, istioctl
 brew install cdm/tools/bb-analytics      # Analyze Bitbucket commit activity
+brew install cdm/tools/sifr              # One-time links for secrets and files, end-to-end encrypted
 ```
 
 ### Updating
