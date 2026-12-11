@@ -9,15 +9,15 @@
 class Escctl < Formula
   desc "Create, change and delete Swisscom ESC virtual machines from YAML specs"
   homepage "https://cdm.ghe.com/platform/escctl"
-  version "0.2.7"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://nexus.dev.cdm-internal.ch/repository/homebrew-binaries/escctl/0.2.7/escctl-0.2.7-darwin-intel.tar.gz"
-      sha256 "b3c3adf9f1b7d1e57d9e8af04cfe52b6a6434bd0f759f84d247e3f8d8c7abb99"
+      url "https://nexus.dev.cdm-internal.ch/repository/homebrew-binaries/escctl/0.3.0/escctl-0.3.0-darwin-intel.tar.gz"
+      sha256 "59cd55239abd5740156de709ad421600b8fb4cf538b0593fa0c31b6a0bcc8009"
     else
-      url "https://nexus.dev.cdm-internal.ch/repository/homebrew-binaries/escctl/0.2.7/escctl-0.2.7-darwin-arm.tar.gz"
-      sha256 "9ce8815b4559d784b34314a137341f6636a7ffac9befb9230acd58045df3d14a"
+      url "https://nexus.dev.cdm-internal.ch/repository/homebrew-binaries/escctl/0.3.0/escctl-0.3.0-darwin-arm.tar.gz"
+      sha256 "7d0cc593489d821e71539d6d8d0bd2eacd62a75594e7658e1d3159659d3e0172"
     end
   end
 
